@@ -37,13 +37,13 @@ const ADD_COOLDOWN_SLOTS = 60;
 const STOP_LOSS = -0.18;
 const TRAIL_ARM_GAIN = 0.45; // trailing give-back applies after this gain
 const TRAIL_GIVEBACK = 0.34; // sell all if value falls this far below its peak mark
-const TP1_GAIN = 0.4;
+const TP1_GAIN = 0.42; // harvest a little later: dev grading showed +40% exits clipped runners
 const TP1_FRACTION = 0.4;
 const TP2_GAIN = 2.2;
 const TP2_FRACTION = 0.45;
 const TIME_STOP_SLOTS = 9_000;
 const TIME_STOP_MIN_GAIN = 0.12;
-const FLOW_EXIT_NET_SOL = -1.2; // heavy net selling in the crowd window while in profit
+const FLOW_EXIT_NET_SOL = -1.0; // heavy net selling in the crowd window while in profit
 
 // ---- guardrail pacing: >=20 mints round-tripped, drawdown <= 50% ----
 const TARGET_MINTS = 26;
